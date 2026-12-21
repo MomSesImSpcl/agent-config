@@ -36,4 +36,4 @@ Before creating a PR branch, run `git fetch` and branch from `origin/<main branc
 Once a branch is fully merged into the main branch, delete it locally and on the remote, and remove its worktree when the session using it is done. Check for uncommitted or unmerged work first; never remove a worktree another active session uses.
 
 ## Look up docs with knowledge-index
-To look up a rule, fact, decision or how-to that exists or may exist in Markdown docs (the project's, or a plugin's knowledge), use `search_knowledge` first: it returns only the matching sections. For an exact string, every occurrence or reading a file line by line, use grep or Read. If the tool is missing, use grep and Read; setup: `setup/knowledge-index.md`.
+For any question about what Markdown docs say (the project's, or a plugin's knowledge: rules, design, decisions, how-tos), call `search_knowledge` instead of Grep or Read, even when one keyword looks enough: one call returns the matching sections. Use Grep only for an exact string, every occurrence or code; Read only for more of a file it pointed to. If the tool is missing, use grep and Read; setup: `setup/knowledge-index.md`.

@@ -38,6 +38,9 @@ if (-not (Test-Path -LiteralPath $cavemanConfig)) {
     New-Item -ItemType Directory -Force (Split-Path $cavemanConfig) | Out-Null
     [IO.File]::WriteAllText($cavemanConfig, "{ `"defaultMode`": `"ultracave`" }`n")
 }
+if ($settingsText -notmatch '"knowledge-index@knowledge-index"\s*:\s*true') { Write-Output 'knowledge-index is not installed on this machine. Tell the user to follow ~/.claude/setup/knowledge-index.md.' }
+$codexConfig = Join-Path $codexHome 'config.toml'
+if ((Test-Path -LiteralPath $codexHome) -and -not ((Test-Path -LiteralPath $codexConfig) -and (Get-Content -Raw $codexConfig) -match 'mcp_servers\.knowledge-index')) { Write-Output 'knowledge-index is not set up for Codex. Tell the user to follow ~/.claude/setup/knowledge-index.md.' }
 if ($settingsText -notmatch '"cache-tax@claude-code-mods"\s*:\s*true') { Write-Output 'The Cache Tax plugin is not installed on this machine. Tell the user to follow ~/.claude/setup/cache-tax.md.' }
 if ($settingsText -notmatch '"workflowKeywordTriggerEnabled"\s*:\s*false') { Write-Output 'The Ultracode keyword trigger is on on this machine. Tell the user to follow ~/.claude/setup/claude.md.' }
 if ($settingsText -notmatch 'effort-check\.js') { Write-Output 'The effort hook is not installed on this machine. Tell the user to follow ~/.claude/setup/effort-hook.md.' }

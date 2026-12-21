@@ -43,4 +43,4 @@ After a rule edit, inspect the full diff, commit only the relevant tracked files
 
 ## Tool setup guides
 
-[RTK](setup/rtk.md) · [Ponytail](setup/ponytail.md) · [Caveman](setup/caveman.md) · [Cache Tax](setup/cache-tax.md) · [Effort hook](setup/effort-hook.md) · [Hindsight](setup/hindsight.md) · [Permissions](setup/permissions.md)
+[RTK](setup/rtk.md) · [Ponytail](setup/ponytail.md) · [knowledge-index](setup/knowledge-index.md) · [Caveman](setup/caveman.md) · [Cache Tax](setup/cache-tax.md) · [Effort hook](setup/effort-hook.md) · [Hindsight](setup/hindsight.md) · [Permissions](setup/permissions.md)

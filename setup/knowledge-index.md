@@ -22,4 +22,4 @@ MCP server with one tool, `search_knowledge`: searches Markdown docs by section 
    ```
    Replace `<home>` with the full path of your home folder. Codex finds the project's docs only; plugin markers are found through Claude Code's plugin list.
 
-The sync script warns at session start while it is missing.
+The sync script warns at session start while it is missing, and pulls updates into `~/knowledge-index` at each session start.

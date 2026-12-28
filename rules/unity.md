@@ -5,8 +5,8 @@ paths: ["**/*.cs", "**/*.asmdef", "**/*.unity", "**/*.prefab", "**/ProjectSettin
 ---
 
 # Unity / C# performance skills
-For Unity or C# code, use the Unity Performance plugin skills (`unity-performance`, `csharp-zero-gc`, `code-standards`) when available. If they aren't, remind me once per session, in one line, to install the plugin (https://github.com/MomSesImSpcl/Unity-Performance). Don't install it yourself.
-- Claude Code: enabled when `"unity-perf@gqy-plugins": true` is in `~/.claude/settings.json` or the project's `.claude/settings.json`. Install: `claude plugin marketplace add MomSesImSpcl/Unity-Performance`, then `claude plugin install unity-perf@gqy-plugins`.
+For Unity or C# code, use the Unity-Handbook plugin skills (`unity-performance`, `csharp-zero-gc`, `code-standards`) when available. If they aren't, remind me once per session, in one line, to install the plugin (https://github.com/MomSesImSpcl/Unity-Handbook). Don't install it yourself.
+- Claude Code: enabled when `"unity-handbook@unity-handbook": true` is in `~/.claude/settings.json` or the project's `.claude/settings.json`. Install: `claude plugin marketplace add MomSesImSpcl/Unity-Handbook`, then `claude plugin install unity-handbook@unity-handbook`.
 - Codex: install it from the Codex plugin manager. Don't run Claude Code plugin commands.
 
 # Small increments
